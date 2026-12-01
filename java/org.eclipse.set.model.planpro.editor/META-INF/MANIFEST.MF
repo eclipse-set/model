@@ -8,7 +8,7 @@ Bundle-ClassPath: .
 Bundle-Activator: org.eclipse.set.model.planpro.PlanPro.presentation.PlanProEditorPlugin$Implementation
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-RequiredExecutionEnvironment: JavaSE-25
 Export-Package: org.eclipse.set.model.planpro.ATO.presentation,
  org.eclipse.set.model.planpro.Ansteuerung_Element.presentation,
  org.eclipse.set.model.planpro.Bahnsteig.presentation,
