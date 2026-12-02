@@ -5,9 +5,9 @@ First, instructions on how to work on the component locally using the Eclipse ID
 
 ## Prerequisites
 
-- A Java Development Kit 21
-- Maven (3.9.9) 
-- Eclipse IDE (2025-12)
+- A Java Development Kit 25
+- Maven (3.9.11) 
+- Eclipse IDE (2026-09)
 
 # Development
 

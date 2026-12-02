@@ -65,8 +65,8 @@
 							<showWarnings>true</showWarnings>
 							<showDeprecation>true</showDeprecation>
 							<useProjectSettings>true</useProjectSettings>
-							<compilerVersion>21</compilerVersion>
-							<release>21</release>
+							<compilerVersion>25</compilerVersion>
+							<release>25</release>
 						</configuration>
 					</plugin>
 
